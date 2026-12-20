@@ -16,8 +16,8 @@ Hello! I'm **Abdulmajeed Al-Maari**, an Information Technology graduate passiona
 
 - 🎓 Bachelor's Degree in Information Technology – Hadhramout University (2021–2025).
 - 💼 Currently working as an IT Support Specialist at Arab Wear Doz.
-- 📱 Interested in developing Android and iOS applications.
-- 🌱 Currently learning Advanced Flutter, Firebase & Clean Architecture.
+- 📱 Experienced in developing Android and iOS applications using Flutter.
+- 💪 Experienced in Flutter, Firebase & Clean Architecture.
 - 💬 Ask me about Flutter, Dart, Networking & CCTV Systems.
 - 📫 Email: almarybdalmjyd70@gmail.com
 
