@@ -69,22 +69,6 @@ A self-hosted web platform for managing company data, including a complete emplo
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=abdulmajeed-almaari&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdulmajeed-almaari&layout=compact&theme=tokyonight&hide_border=true"/>
-
-<br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=abdulmajeed-almaari&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
 ## 🤝 Connect With Me
 
 <div align="center">
