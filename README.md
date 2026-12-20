@@ -31,6 +31,10 @@ Hello! I'm **Abdulmajeed Al-Maari**, an Information Technology graduate passiona
 <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
 <img src="https://img.shields.io/badge/GetX-8A2BE2?style=for-the-badge&logo=flutter&logoColor=white"/>
 <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white"/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
@@ -51,20 +55,17 @@ A weather application featuring current weather, 7-day forecasts, city search an
 
 **Technologies:** Flutter, Dart, REST API, OpenWeather API
 
-### 📝 Notes App
-A lightweight application for creating, saving and managing daily notes.
-
-**Technologies:** Flutter, Dart, SQFlite
-
 ### ✅ Task Management App
 A task management application with add, edit, delete and update functionality.
 
 **Technologies:** Flutter, Dart, SQFlite
 
-### 👥 Human Resources Management System
-A web application for managing employees and job vacancies.
+### 🌐 Sanad Platform - Employee Archive & Branch Assets
+A self-hosted web platform for managing company data, including a complete employee archive and branch assets management system. Deployed locally on an Ubuntu Server using Docker and Nginx.
 
-**Technologies:** HTML, CSS, JavaScript
+**Features:** Employee Archive with full records, Branch Assets Tracking, Search & Filtering, Secure Data Management
+
+**Technologies:** HTML, CSS, JavaScript, Supabase, Docker, Nginx, Ubuntu Server
 
 ---
 
